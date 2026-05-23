@@ -1,0 +1,28 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment folders
+venv/
+ENV/
+env/
+Scripts/
+Lib/
+Include/
+pyvenv.cfg
+share/
+games/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Test and packaging
+.pytest_cache/
+.python-version
+
+# Jupyter Notebook
+.ipynb_checkpoints/
